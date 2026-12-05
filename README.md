@@ -2,8 +2,6 @@
 
 **Name(s)**: Melissa Xiang
 
-**Website Link**: [Exploring early-game objectives in professional League of Legends: Does first dragon matter?](https://melxng.github.io/project04-firstdragon/)
-
 ## Introduction
 
 In the gaming community, League of Legends (also known as League or LoL) is a 5v5 team-based multiplayer online battle arena (MOBA) game developed by Riot Games, first initially released in 2009 in the United States. It has since grown immensely in popularity, as League is now one of the most famous games worldwide with hundreds of thousands of people still tuning in to livestreams of the game. Although Riot does not provide an exact number of players, League is roughly estimated to have roughly 500,000 to 1 million live concurrent players.
